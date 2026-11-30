@@ -63,7 +63,7 @@
 ---
 
 ## ✍️ Quote of the Day
-> "Threats evolve, so must defenders."
+> "Knowledge is the best defense."
 
 ---
 
@@ -73,4 +73,4 @@
 ---
 
 ## ⏰ Last Updated
-Last Updated: 2026-11-29 03:31 UTC
+Last Updated: 2026-11-30 03:56 UTC
