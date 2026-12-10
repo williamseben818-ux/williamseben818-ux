@@ -63,7 +63,7 @@
 ---
 
 ## ✍️ Quote of the Day
-> "Data is gold — protect it like treasure."
+> "Cybersecurity is not a tool, it’s a mindset."
 
 ---
 
@@ -73,4 +73,4 @@
 ---
 
 ## ⏰ Last Updated
-Last Updated: 2026-12-09 07:27 UTC
+Last Updated: 2026-12-10 11:01 UTC
