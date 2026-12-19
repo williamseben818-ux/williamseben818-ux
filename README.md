@@ -63,7 +63,7 @@
 ---
 
 ## ✍️ Quote of the Day
-> "Hackers never sleep, so neither should vigilance."
+> "In security, complacency is the biggest vulnerability."
 
 ---
 
@@ -73,4 +73,4 @@
 ---
 
 ## ⏰ Last Updated
-Last Updated: 2026-12-18 01:55 UTC
+Last Updated: 2026-12-19 01:53 UTC
