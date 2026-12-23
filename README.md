@@ -63,7 +63,7 @@
 ---
 
 ## ✍️ Quote of the Day
-> "The strongest firewall is human awareness."
+> "Defense in depth, knowledge in breadth."
 
 ---
 
@@ -73,4 +73,4 @@
 ---
 
 ## ⏰ Last Updated
-Last Updated: 2026-12-22 03:40 UTC
+Last Updated: 2026-12-23 03:03 UTC
